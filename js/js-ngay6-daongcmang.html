@@ -1,0 +1,26 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>hàm đảo ngược mảng</title>
+</head>
+
+<body>
+    <script>
+        function reverseArray(arr) {
+            var reversed = [];
+            for (var i = arr.length - 1; i >= 0; i--) {
+                reversed.push(arr[i]);
+            }
+            return reversed;
+        }
+
+        // Example usage:
+        var originalArray = [1, 2, 3, 4, 5];
+        var reversedArray = reverseArray(originalArray);
+        document.write("Mảng đảo ngược: " + reversedArray + "<br>");
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chia trang bằng Grid</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            /* 3 cột, tỉ lệ 1-2-1 */
+            height: 100vh;
+        }
+
+        .col {
+            padding: 20px;
+            font-size: 1.5em;
+            color: white;
+        }
+
+        .col1 {
+            background: #9b59b6;
+        }
+
+        .col2 {
+            background: #f39c12;
+        }
+
+        .col3 {
+            background: #16a085;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="col col1">Cột 1</div>
+        <div class="col col2">Cột 2 (rộng gấp đôi)</div>
+        <div class="col col3">Cột 3</div>
+    </div>
+
+</body>
+
+</html>

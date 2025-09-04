@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nhập dãy số và tính tổng</title>
+</head>
+
+<body>
+    <h2>Tính tổng và trung bình cộng dãy số</h2>
+    <script>
+        let numbers = [];
+        while (true) {
+            let input = prompt("nhập số: ");
+            if (input === "" || input === null) break;
+            let num = Number(input);
+            if (!isNaN(num)) {
+                numbers.push(Number(num));
+            } else {
+                alert("Vui lòng nhập số hợp lệ !");
+            }
+        }
+        let sum = 0;
+        for (let num of numbers) {
+            sum += num;
+        }
+        let avg = numbers.length > 0 ? sum / numbers.length : 0;
+
+
+        document.write("Danh sách số: " + numbers.join(", ") + "<br>");
+        document.write("Tổng: " + sum + "<br>");
+        document.write("Trung bình cộng: " + avg.toFixed(2));
+
+    </script>
+</body>
+
+</html>

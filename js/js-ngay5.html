@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Danh sách bạn bè ( dùng vòng lặp ) </h2>
+    <script>
+        let friends = [];
+        while (true) {
+            let name = prompt("Nhập tên bạn bè:");
+            if (name === "" || name === null) break;
+            friends.push(name);
+        }
+        let list = "<ul>";
+        for (let friend of friends) {
+            list += "<li>" + friend + "</li>";
+        }
+        list += "</ul>";
+        document.write(list);
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Đếm số chẵn số lẻ</title>
+</head>
+
+<body>
+    <h2>Đếm số chẵn số lẻ</h2>
+    <script>
+        let numbers = [];
+        while (true) {
+            let input = prompt("Nhập một số (để trống để dừng): ");
+            if (input === "" || input === null) break;
+            let num = Number(input);
+            if (!isNaN(num)) {
+                numbers.push(Number(num));
+            } else {
+                alert("Vui lòng nhập số hợp lệ !");
+            }
+        }
+        let evenCount = 0, oddCount = 0;
+        for (let num of numbers) {
+            if (num % 2 === 0) {
+                evenCount++;
+            } else {
+                oddCount++;
+            }
+        }
+
+        document.write("Danh sách số: " + numbers.join(", ") + "<br>");
+        document.write("Số lẻ: " + evenCount + "<br>");
+        document.write("Số chẵn: " + oddCount + "<br>");
+
+    </script>
+</body>
+
+</html>

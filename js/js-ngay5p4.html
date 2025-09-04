@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tìm số lớn nhất và nhỏ nhất</title>
+</head>
+
+<body>
+    <h2>Tìm số lớn nhất và nhỏ nhất</h2>
+    <script>
+        let numbers = [];
+        while (true) {
+            let num = prompt("Nhập số (để trống để dừng): ");
+            if (num === "" || num === null) break;
+            if (!isNaN(num)) {
+                numbers.push(Number(num));
+            } else alert("Nhập số hợp lệ!");
+        }
+        if (numbers.length === 0) {
+            document.write("Không có số nào được nhập.");
+        } else {
+            let min = numbers[0], max = numbers[0];
+            for (let i = 0; i < numbers.length; i++) {
+                if (min > numbers[i]) min = numbers[i];
+                if (max < numbers[i]) max = numbers[i];
+            }
+            document.write("Danh sách số: " + numbers.join(", ") + "<br>");
+            document.write("Max: " + max + "<br>");
+            document.write("Min: " + min + "<br>");
+        }
+    </script>
+</body>
+
+</html>

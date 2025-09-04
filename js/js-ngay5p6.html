@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tìm kiếm phần tử trong mảng</title>
+</head>
+
+<body>
+    <h2>Tìm kiếm phần tử trong mảng</h2>
+    <script>
+        let numbers = [];
+        while (true) {
+            let num = prompt("Nhập số (để trống để dừng): ");
+            if (num === null || num === "") break;
+            if (!isNaN(num)) {
+                numbers.push(Number(num));
+            } else alert("Nhập số hợp lệ!");
+        }
+        let target = prompt("Nhập số cần tìm: ");
+        if (target !== null && target !== "" && !isNaN(target)) {
+            target = Number(target);
+            let found = [];
+            for (let i = 0; i < numbers.length; i++) {
+                if (numbers[i] === target) {
+                    found.push(i);
+                }
+            }
+            if (found.length > 0) {
+                document.write("Số " + target + " có trong mảng và ở các vị trí: " + found.join(", ") + "<br>");
+            } else {
+                document.write("Số " + target + " không có trong mảng.<br>");
+            }
+        } else {
+            document.write("Giá trị tìm kiếm không hợp lệ.<br>");
+        }
+        document.write("Danh sách số: " + numbers.join(", ") + "<br>");
+    </script>
+
+</body>
+
+</html>

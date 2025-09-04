@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bảng cửu chương</title>
+</head>
+
+<body>
+    <script>
+        let n = prompt("Nhập n: ");
+        let result = "<h3>Bảng cửu chương " + n + "</h3><ul>";
+        for (let i = 1; i <= 10; i++) {
+            result += "<li>" + n + " x " + i + " = " + n * i + "</li>";
+        }
+        result += "</ul>";
+        document.write(result);
+    </script>
+</body>
+
+</html>
